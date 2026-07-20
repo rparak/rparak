@@ -26,7 +26,7 @@ Science, Artificial Intelligence, Robotics, Simulation, Mathematics, Sustainabil
 
 **📝 Google Scholar**
 
-https://scholar.google.com/citations?user=BaYFvgIAAAAJ&hl=en
+[Articles](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=roman+parák&btnG=)
 
 **✉️ Contact**
 
