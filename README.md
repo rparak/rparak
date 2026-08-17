@@ -16,10 +16,6 @@ Advanced Research Methodologies, Data Collection & Analysis, Literature Review, 
 
 Simulation, Robotics, Kinematics, Motion & Path Planning, Synthetic Data Generation, Machine Vision & Image Processing, Optimization, Evolutionary Computation, Machine Learning & Reinforcement Learning
 
-**📝 Programming Languages**
-
-Python, C, C++, C\#, IEC 61131-3, MATLAB
-
 **🚀 Personal Interests**
 
 Science, Artificial Intelligence, Robotics, Simulation, Mathematics, Sustainability, Continuous Learning, Healthy Lifestyle, Running, Travel
