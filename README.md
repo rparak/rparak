@@ -1,54 +1,39 @@
-# 🙋‍♂️ About me...
+# Hi, I'm Roman Parák 👋
 
-Passionate and driven researcher specializing in industrial artificial intelligence, robotics, and simulation, with a strong focus on developing AI-based solutions to address complex engineering challenges and enhance efficiency, flexibility, and autonomy.
+I work at the intersection of **Physical AI, robotics, and simulation**, developing AI-based solutions to complex engineering challenges that make robotic systems more efficient, flexible, and autonomous.
 
-Holds a Ph.D. from Brno University of Technology, with research focused on developing advanced methods in industrial robotics aligned with modern robotics principles. The dissertation, [*Design of Advanced Methods in the Field of Industrial Robotics Fitting into the Concept of Industry 4.0*](https://github.com/rparak/PhD_Thesis), was awarded the Werner von Siemens Prize for the Best Doctoral Thesis on Industry 4.0. Through methodical, high-quality applied research, it bridges theoretical development with practical implementation, delivering solutions that are both cutting-edge and industry-relevant.
+My background is in research. At Brno University of Technology, I earned a Ph.D. in industrial robotics focused on efficient motion planning in unstructured environments, combining reinforcement learning and physics simulation. The thesis, [*Design of Advanced Methods in the Field of Industrial Robotics Fitting into the Concept of Industry 4.0*](https://github.com/rparak/PhD_Thesis), received the **Werner von Siemens Award for the Best Doctoral Thesis in Industry 4.0**.
 
-Actively contributes to the robotics and AI community through open-source projects, with many available on GitHub and YouTube, as well as through peer-reviewed publications accessible via Google Scholar. Regularly presents research at international and regional conferences, as well as B2B meetups, to foster knowledge exchange and strengthen community engagement.
+Since then, I have moved into technical leadership. I co-led the INTEMAC research and innovation center and headed **JIC Smart Factory**, the expert division for smart manufacturing and industrial AI at the South Moravian Innovation Centre (JIC), while staying hands-on in solving real-world engineering problems.
 
-Beyond professional pursuits, committed to continuous learning, sustainability, and maintaining a healthy lifestyle through running and mindful nutrition.
+Today, my focus is on enabling robots to learn complex tasks and operate as autonomously as possible. Most of my work is open source, and this profile is where I share it.
 
-**🔎 Research**
+## 🔬 Focus Areas
 
-Advanced Research Methodologies, Data Collection & Analysis, Literature Review, Reading & Writing of Scientific Papers, Presentation & Communication, Critical Thinking & Problem Solving
+- **Physical AI and robot learning**: reinforcement learning, learning complex tasks in simulation
+- **Sim-to-real transfer**: bridging the gap between simulated and real robots
+- **Motion planning**: efficient planning for a wide range of robot structures in unstructured environments
+- **Physics simulation and digital twins**: high-fidelity simulation of robotic systems
+- **Synthetic data and machine vision**: training AI models when real data is scarce or expensive
+- **Optimization**: stochastic and evolutionary methods for complex robotics problems
 
-**✨ Expertise Areas**
+## 📫 Connect
 
-Simulation, Robotics, Kinematics, Motion & Path Planning, Synthetic Data Generation, Machine Vision & Image Processing, Optimization, Evolutionary Computation, Machine Learning & Reinforcement Learning
-
-**🚀 Personal Interests**
-
-Science, Artificial Intelligence, Robotics, Simulation, Mathematics, Sustainability, Continuous Learning, Healthy Lifestyle, Running, Travel
-
-**📝 Google Scholar**
-
-[Articles](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=roman+parák&btnG=)
-
-**✉️ Contact**
-
-<p align="center">
+<p align="left">
+  <a href="https://www.linkedin.com/in/roman-parak/" target="_blank" rel="noopener noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" height="36" style="vertical-align:top; margin:4px">
+  </a>
   <a href="mailto:roman.parak@outlook.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Microsoft_Outlook_Icon_%282025–present%29.svg"
-         alt="Outlook"
-         height="40"
-         style="vertical-align:top; margin:4px">
-  </a>
-  <a href="https://www.linkedin.com/in/roman-parak-53960910a/" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg"
-         alt="LinkedIn"
-         height="40"
-         style="vertical-align:top; margin:4px">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Microsoft_Outlook_Icon_%282025–present%29.svg" alt="Email" height="36" style="vertical-align:top; margin:4px">
   </a>
 </p>
 
-**🤝 Support**
+## 🎬 Subscribe
 
-<p align="center">
-  <a href="https://www.youtube.com/@RomanParak/videos" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube" height="40" style="vertical-align:top; margin:4px; fill: red;">
+Demonstrations of my robotics projects are on YouTube.
+
+<p align="left">
+  <a href="https://www.youtube.com/@RomanParak?sub_confirmation=1" target="_blank" rel="noopener noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="Subscribe on YouTube" height="36" style="vertical-align:top; margin:4px">
   </a>
 </p>
-
-
-
-
