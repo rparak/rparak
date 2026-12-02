@@ -1,4 +1,4 @@
-# Hi, I'm Roman Parák 👋
+# Hi, I'm Roman Parák 🤖
 
 I work at the intersection of **Physical AI, robotics, and simulation**, developing AI-based solutions to complex engineering challenges that make robotic systems more efficient, flexible, and autonomous.
 
