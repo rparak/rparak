@@ -8,6 +8,8 @@ Since then, I have moved into technical leadership. I co-led the INTEMAC researc
 
 Today, my focus is on enabling robots to learn complex tasks and operate as autonomously as possible.
 
+I never take the path of least resistance and believe in the courage to think differently. I enjoy challenges whose solutions have real meaning and impact.
+
 ## 🔬 Focus Areas
 
 - **Physical AI and robot learning**: reinforcement learning, learning complex tasks in simulation
