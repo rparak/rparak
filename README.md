@@ -6,7 +6,7 @@ My background is in research. At Brno University of Technology, I earned a Ph.D.
 
 Since then, I have moved into technical leadership. I co-led the INTEMAC research and innovation center and headed **JIC Smart Factory**, the expert division for smart manufacturing and industrial AI at the South Moravian Innovation Centre (JIC), while staying hands-on in solving real-world engineering problems.
 
-Today, my focus is on enabling robots to learn complex tasks and operate as autonomously as possible. Most of my work is open source, and this profile is where I share it.
+Today, my focus is on enabling robots to learn complex tasks and operate as autonomously as possible.
 
 ## 🔬 Focus Areas
 
